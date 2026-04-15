@@ -33,3 +33,7 @@ coverage/
 # System files
 .DS_Store
 Thumbs.db
+
+# Example
+example.ts
+example_.js
